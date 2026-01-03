@@ -1,0 +1,10 @@
+2026-01-03T18:22:56.483Z: Operation `contacts.insertOne()` buffering timed out after 10000ms
+MongooseError: Operation `contacts.insertOne()` buffering timed out after 10000ms
+    at Timeout._onTimeout (C:\Users\srkha\OneDrive\Desktop\Portfolio\server\node_modules\mongoose\lib\drivers\node-mongodb-native\collection.js:131:25)
+    at listOnTimeout (node:internal/timers:605:17)
+    at process.processTimers (node:internal/timers:541:7)
+2026-01-03T18:24:24.143Z: Operation `contacts.insertOne()` buffering timed out after 10000ms
+MongooseError: Operation `contacts.insertOne()` buffering timed out after 10000ms
+    at Timeout._onTimeout (C:\Users\srkha\OneDrive\Desktop\Portfolio\server\node_modules\mongoose\lib\drivers\node-mongodb-native\collection.js:131:25)
+    at listOnTimeout (node:internal/timers:605:17)
+    at process.processTimers (node:internal/timers:541:7)

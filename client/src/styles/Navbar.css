@@ -1,0 +1,102 @@
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    background: rgba(10, 10, 10, 0.8);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding: var(--space-sm) 0;
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 var(--space-md);
+}
+
+.nav-logo {
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    font-weight: 700;
+    background: var(--gradient-main);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.nav-menu {
+    display: flex;
+    gap: var(--space-md);
+    margin: 0;
+}
+
+.nav-item a {
+    font-size: 1rem;
+    font-weight: 500;
+    transition: color var(--transition-fast);
+}
+
+.nav-item a:hover {
+    color: var(--accent-primary);
+}
+
+.nav-socials {
+    display: flex;
+    gap: var(--space-sm);
+    align-items: center;
+}
+
+.nav-socials a {
+    color: var(--text-secondary);
+    /* Assuming this var exists, defaulting to inherited if not */
+    transition: color var(--transition-fast);
+    display: flex;
+    align-items: center;
+}
+
+.nav-socials a:hover {
+    color: var(--accent-primary);
+}
+
+.nav-toggle {
+    display: none;
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+    .nav-toggle {
+        display: block;
+    }
+
+    .nav-menu {
+        position: fixed;
+        top: 60px;
+        left: 0;
+        width: 100%;
+        height: calc(100vh - 60px);
+        background: var(--bg-primary);
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        transform: translateX(100%);
+        transition: transform var(--transition-normal);
+        gap: var(--space-xl);
+    }
+
+    .nav-menu.active {
+        transform: translateX(0);
+    }
+
+    .nav-item a {
+        font-size: 1.5rem;
+    }
+
+    .nav-socials {
+        display: none;
+        /* Hide on mobile for now to save space */
+    }
+}

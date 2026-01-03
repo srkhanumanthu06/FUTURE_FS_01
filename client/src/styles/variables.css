@@ -1,0 +1,77 @@
+:root {
+  /* Colors - Aesthetic Navy Palette */
+  --bg-primary: #000000;
+  /* Pure Black */
+  --bg-secondary: #0a0a12;
+  /* Dark Blue/Black */
+  --text-primary: #f8fafc;
+  /* Slate 50 */
+  --text-secondary: #94a3b8;
+  /* Slate 400 */
+  --accent-primary: #38bdf8;
+  /* Sky 400 */
+  --accent-hover: #0ea5e9;
+  --accent-glow: rgba(56, 189, 248, 0.4);
+
+  /* Gradients */
+  --gradient-main: linear-gradient(135deg, #38bdf8 0%, #818cf8 100%);
+  /* Sky to Indigo */
+  --gradient-dark: linear-gradient(to bottom, #020617, #0f172a);
+
+  /* Spacing */
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 2rem;
+  --space-lg: 4rem;
+  --space-xl: 8rem;
+
+  /* Typography */
+  --font-main: 'Inter', system-ui, sans-serif;
+  --font-heading: 'Outfit', sans-serif;
+
+  /* Transitions */
+  --transition-fast: 0.2s ease;
+  --transition-normal: 0.3s ease-in-out;
+  /* New Body Gradient */
+  /* More black with brighter dark blue gradient */
+  --bg-gradient-body: linear-gradient(135deg, #000000 50%, #05204a 100%);
+  /* Black to Dark Navy */
+}
+
+body {
+  background: var(--bg-gradient-body);
+  background-attachment: fixed;
+  color: var(--text-primary);
+  font-family: var(--font-main);
+  margin: 0;
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-primary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--bg-secondary);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-primary);
+}
